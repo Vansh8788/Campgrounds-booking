@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Add Campground</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<header class="navbar">
+<div class="logo">Campgrounds</div>
+<nav class="nav-links">
+<a href="index.html">Home</a>
+<a href="campgrounds.html">Campgrounds</a>
+<div class="dropdown" id="actionsDropdown">
+<button class="dropbtn">Actions ▾</button>
+<div class="dropdown-content">
+<a href="add-campground.html">Add New Campground</a>
+<a href="delete-campground.html">Delete Campground</a>
+</div>
+</div>
+</div>
+<a href="login.html" id="loginLink">Login</a>
+<a href="#" id="logoutLink" style="display:none;">Logout</a>
+</nav>
+</header>
+
+
+<div class="form-container">
+<h2>Add a New Campground</h2>
+<form id="addCampForm">
+<input type="text" id="campName" placeholder="Campground Name" required>
+<input type="text" id="campLocation" placeholder="Location" required>
+<input type="text" id="campprice" placeholder="price" required>
+<input type="text" id="campImage" placeholder="Image URL" required>
+<button type="submit">Add Campground</button>
+</form>
+</div>
+
+
+<script src="script.js"></script>
+</body>
+</html>

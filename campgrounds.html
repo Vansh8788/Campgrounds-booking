@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Campgrounds</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<header class="navbar">
+<div class="logo">Campgrounds</div>
+<nav class="nav-links">
+<a href="index.html">Home</a>
+<a href="campgrounds.html">Campgrounds</a>
+<div class="dropdown" id="actionsDropdown">
+<button class="dropbtn">Actions ▾</button>
+<div class="dropdown-content">
+<a href="add-campground.html">Add New Campground</a>
+<a href="delete-campground.html">Delete Campground</a>
+</div>
+</div>
+</div>
+<a href="login.html" id="loginLink">Login</a>
+<a href="#" id="logoutLink" style="display:none;">Logout</a>
+</nav>
+</header>
+
+<h1 style="font-size: 70px;" id="head">Available Campgrounds</h1>
+
+
+<section class="camp-list" id="campList"></section>
+
+
+<script src="script.js"></script>
+</body>
+</html>
